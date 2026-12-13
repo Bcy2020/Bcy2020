@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="88" viewBox="0 0 432 88">
+<rect width="432" height="88" rx="12" fill="#202133"/>
+<g fill="none" stroke="#ffbf83" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round">
+<path d="M36 37l8-8a11 11 0 0116 16l-9 9M49 51l-9 9a11 11 0 01-16-16l9-9M34 52l16-16"/>
+<path d="M397 33l13-13m-12 0h12v12"/></g>
+<g font-family="Arial, sans-serif"><text x="84" y="38" fill="#f2f7fb" font-size="22" font-weight="bold">dsh-cc-ecosystem</text>
+<text x="84" y="65" fill="#c0cfdd" font-size="17">Claude Code setup for DeepSeek Harness</text></g></svg>
