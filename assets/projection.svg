@@ -1,0 +1,38 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 128" width="880" height="128" role="img" aria-label="Xuanming Bao · Shining Pau">
+<defs>
+<linearGradient id="ink"><stop stop-color="#101822"/><stop offset="1" stop-color="#142e3a"/></linearGradient>
+<linearGradient id="mesh"><stop stop-color="#72cfef" stop-opacity="0"/><stop offset=".35" stop-color="#79ddf3"/><stop offset=".79" stop-color="#86f3ce"/><stop offset="1" stop-color="#a1ebfa" stop-opacity=".2"/></linearGradient>
+<path id="curve" d="M355 92 C475 92 493 3 583 32 S700 153 786 63 S894 -5 932 38"/>
+<style>@media (prefers-reduced-motion:no-preference){.flow{animation:travel 14s linear infinite}@keyframes travel{to{stroke-dashoffset:-318}}}</style>
+</defs>
+<rect width="880" height="128" rx="12" fill="url(#ink)"/>
+<g fill="none" stroke="url(#mesh)" stroke-width="1">
+<use xlink:href="#curve" transform="translate(0 -13.00) scale(1 1.000)" opacity="0.77"/>
+<use xlink:href="#curve" transform="translate(2 -8.94) scale(1 0.948)" opacity="0.75"/>
+<use xlink:href="#curve" transform="translate(4 -4.88) scale(1 0.896)" opacity="0.74"/>
+<use xlink:href="#curve" transform="translate(6 -0.82) scale(1 0.844)" opacity="0.72"/>
+<use xlink:href="#curve" transform="translate(8 3.24) scale(1 0.792)" opacity="0.71"/>
+<use xlink:href="#curve" transform="translate(10 7.30) scale(1 0.740)" opacity="0.69"/>
+<use xlink:href="#curve" transform="translate(12 11.36) scale(1 0.688)" opacity="0.67"/>
+<use xlink:href="#curve" transform="translate(14 15.42) scale(1 0.636)" opacity="0.66"/>
+<use xlink:href="#curve" transform="translate(16 19.48) scale(1 0.584)" opacity="0.64"/>
+<use xlink:href="#curve" transform="translate(18 23.54) scale(1 0.532)" opacity="0.63"/>
+<use xlink:href="#curve" transform="translate(20 27.60) scale(1 0.480)" opacity="0.61"/>
+<use xlink:href="#curve" transform="translate(22 31.66) scale(1 0.428)" opacity="0.59"/>
+<use xlink:href="#curve" transform="translate(24 35.72) scale(1 0.376)" opacity="0.58"/>
+<use xlink:href="#curve" transform="translate(26 39.78) scale(1 0.324)" opacity="0.56"/>
+<use xlink:href="#curve" transform="translate(28 43.84) scale(1 0.272)" opacity="0.55"/>
+<use xlink:href="#curve" transform="translate(30 47.90) scale(1 0.220)" opacity="0.53"/>
+<use xlink:href="#curve" transform="translate(32 51.96) scale(1 0.168)" opacity="0.51"/>
+<use xlink:href="#curve" transform="translate(34 56.02) scale(1 0.116)" opacity="0.50"/>
+<use xlink:href="#curve" transform="translate(36 60.08) scale(1 0.064)" opacity="0.48"/>
+<use xlink:href="#curve" transform="translate(38 64.14) scale(1 0.012)" opacity="0.47"/>
+<use xlink:href="#curve" transform="translate(40 68.20) scale(1 -0.040)" opacity="0.45"/>
+<use xlink:href="#curve" transform="translate(42 72.26) scale(1 -0.092)" opacity="0.43"/>
+<use xlink:href="#curve" transform="translate(44 76.32) scale(1 -0.144)" opacity="0.42"/>
+<use xlink:href="#curve" transform="translate(46 80.38) scale(1 -0.196)" opacity="0.40"/>
+<use xlink:href="#curve" transform="translate(0 -13)" stroke="#ffbc74" stroke-width="5" stroke-linecap="round" stroke-dasharray=".1 158.9" class="flow"/>
+</g>
+<text x="32" y="62" font-family="Georgia, 'Times New Roman', serif" font-size="43" fill="#faf7ee">Xuanming Bao</text>
+<text x="35" y="94" font-family="Consolas, monospace" font-size="15" fill="#91e8d9" letter-spacing="3">SHINING PAU</text>
+</svg>
