@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="118" viewBox="0 0 880 118">
+<rect width="880" height="118" rx="12" fill="#132338"/>
+<g fill="none" stroke="#91cfff" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M27 36h22l12 12v34H27zM49 36v13h12M35 58h18M35 66h18M35 74h10"/>
+<path d="M842 36l16-16m-15 0h15v15"/></g>
+<g font-family="Arial, sans-serif" font-weight="bold">
+<text x="88" y="32" fill="#91cfff" font-size="16" letter-spacing="2">LATEST PAPER</text>
+<text x="87" y="67" fill="#f2f7fb" font-size="28">Preserving Cosine Neighbors</text>
+<text x="87" y="99" fill="#f2f7fb" font-size="28">with the Components Discarded by PCA</text>
+</g></svg>
